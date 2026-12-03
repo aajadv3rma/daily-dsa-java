@@ -2,6 +2,7 @@
 
 | Date | Problem | Difficulty | Topics | Files |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-03 | [1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph | [README](2026/12/2026-12-03-sort-items-by-groups-respecting-dependencies/README.md) · [Solution.java](2026/12/2026-12-03-sort-items-by-groups-respecting-dependencies/Solution.java) |
 | 2026-12-01 | [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle | [README](2026/12/2026-12-01-ugly-number-iii/README.md) · [Solution.java](2026/12/2026-12-01-ugly-number-iii/Solution.java) |
 | 2026-11-30 | [1357. Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | Array, Hash Table, Design | [README](2026/11/2026-11-30-apply-discount-every-n-orders/README.md) · [Solution.java](2026/11/2026-11-30-apply-discount-every-n-orders/Solution.java) |
 | 2026-11-29 | [2076. Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Union-Find, Graph Theory | [README](2026/11/2026-11-29-process-restricted-friend-requests/README.md) · [Solution.java](2026/11/2026-11-29-process-restricted-friend-requests/Solution.java) |
