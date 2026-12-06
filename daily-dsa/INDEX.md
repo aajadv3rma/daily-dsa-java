@@ -2,6 +2,7 @@
 
 | Date | Problem | Difficulty | Topics | Files |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-06 | [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | Array, Depth-First Search, Graph Theory, Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph | [README](2026/12/2026-12-06-valid-arrangement-of-pairs/README.md) · [Solution.java](2026/12/2026-12-06-valid-arrangement-of-pairs/Solution.java) |
 | 2026-12-05 | [3561. Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String, Stack, Simulation | [README](2026/12/2026-12-05-resulting-string-after-adjacent-removals/README.md) · [Solution.java](2026/12/2026-12-05-resulting-string-after-adjacent-removals/Solution.java) |
 | 2026-12-04 | [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers, String | [README](2026/12/2026-12-04-first-matching-character-from-both-ends/README.md) · [Solution.java](2026/12/2026-12-04-first-matching-character-from-both-ends/Solution.java) |
 | 2026-12-03 | [1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph | [README](2026/12/2026-12-03-sort-items-by-groups-respecting-dependencies/README.md) · [Solution.java](2026/12/2026-12-03-sort-items-by-groups-respecting-dependencies/Solution.java) |
