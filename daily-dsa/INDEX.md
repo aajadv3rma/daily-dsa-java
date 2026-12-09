@@ -2,6 +2,7 @@
 
 | Date | Problem | Difficulty | Topics | Files |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-09 | [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | Array, Hash Table, String, String Matching | [README](2026/12/2026-12-09-match-substring-after-replacement/README.md) · [Solution.java](2026/12/2026-12-09-match-substring-after-replacement/Solution.java) |
 | 2026-12-08 | [2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Array, Prefix Sum | [README](2026/12/2026-12-08-minimum-average-difference/README.md) · [Solution.java](2026/12/2026-12-08-minimum-average-difference/Solution.java) |
 | 2026-12-07 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | String, Dynamic Programming, Greedy | [README](2026/12/2026-12-07-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) · [Solution.java](2026/12/2026-12-07-minimum-number-of-food-buckets-to-feed-the-hamsters/Solution.java) |
 | 2026-12-06 | [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | Array, Depth-First Search, Graph Theory, Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph | [README](2026/12/2026-12-06-valid-arrangement-of-pairs/README.md) · [Solution.java](2026/12/2026-12-06-valid-arrangement-of-pairs/Solution.java) |
