@@ -2,6 +2,7 @@
 
 | Date | Problem | Difficulty | Topics | Files |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | Two Pointers, String | [README](2026/12/2026-12-11-subsequence-after-one-replacement/README.md) · [Solution.java](2026/12/2026-12-11-subsequence-after-one-replacement/Solution.java) |
 | 2026-12-10 | [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Array, Hash Table, Simulation | [README](2026/12/2026-12-10-replace-elements-in-an-array/README.md) · [Solution.java](2026/12/2026-12-10-replace-elements-in-an-array/Solution.java) |
 | 2026-12-09 | [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | Array, Hash Table, String, String Matching | [README](2026/12/2026-12-09-match-substring-after-replacement/README.md) · [Solution.java](2026/12/2026-12-09-match-substring-after-replacement/Solution.java) |
 | 2026-12-08 | [2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | Array, Prefix Sum | [README](2026/12/2026-12-08-minimum-average-difference/README.md) · [Solution.java](2026/12/2026-12-08-minimum-average-difference/Solution.java) |
