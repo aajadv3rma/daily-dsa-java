@@ -2,6 +2,7 @@
 
 | Date | Problem | Difficulty | Topics | Files |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-13 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | String | [README](2026/12/2026-12-13-replace-all-digits-with-characters/README.md) · [Solution.java](2026/12/2026-12-13-replace-all-digits-with-characters/Solution.java) |
 | 2026-12-12 | [3732. Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | Array, Math, Greedy, Sorting | [README](2026/12/2026-12-12-maximum-product-of-three-elements-after-one-replacement/README.md) · [Solution.java](2026/12/2026-12-12-maximum-product-of-three-elements-after-one-replacement/Solution.java) |
 | 2026-12-11 | [3983. Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | Two Pointers, String | [README](2026/12/2026-12-11-subsequence-after-one-replacement/README.md) · [Solution.java](2026/12/2026-12-11-subsequence-after-one-replacement/Solution.java) |
 | 2026-12-10 | [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Array, Hash Table, Simulation | [README](2026/12/2026-12-10-replace-elements-in-an-array/README.md) · [Solution.java](2026/12/2026-12-10-replace-elements-in-an-array/Solution.java) |
