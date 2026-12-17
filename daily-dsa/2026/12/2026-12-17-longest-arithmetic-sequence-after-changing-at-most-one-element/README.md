@@ -15,45 +15,43 @@ You can replace at most one element in nums with any integer. Then, you select a
 
 Return an integer denoting the maximum length of the arithmetic subarray you can select.
 
- 
+## Examples
 
-Example 1:
+**Example 1**
 
-Input: nums = [9,7,5,10,1]
+- Input: `nums = [9,7,5,10,1]`
+- Output: `5`
+- Explanation: Replace `nums[3] = 10` with `3` to obtain `[9,7,5,3,1]`, whose common difference is `-2`.
 
-Output: 5
+**Example 2**
 
-Explanation:
+- Input: `nums = [1,2,6,7]`
+- Output: `3`
+- Explanation: Replace `nums[0] = 1` with `-2` to obtain `[-2,2,6,7]`. The subarray `[-2,2,6]` has common difference `4`.
 
-	
-Replace nums[3] = 10 with 3. The array becomes [9, 7, 5, 3, 1].
-	
-Select the subarray [9, 7, 5, 3, 1], which is arithmetic because consecutive elements have a common difference of -2.
+## Constraints
 
-Example 2:
+- `4 <= nums.length <= 10^5`
+- `1 <= nums[i] <= 10^5`
 
-Input: nums = [1,2,6,7]
+## Approach: Prefix and Suffix Lengths
 
-Output: 3
+Build two arrays:
 
-Explanation:
+- `left[i]`: length of the longest arithmetic subarray ending at index `i`.
+- `right[i]`: length of the longest arithmetic subarray starting at index `i`.
 
-	
-Replace nums[0] = 1 with -2. The array becomes [-2, 2, 6, 7].
-	
-Select the subarray [-2, 2, 6, 7], which is arithmetic because consecutive elements have a common difference of 4.
+Each pair of adjacent values is arithmetic, so lengths start at 2 (with length 1 at the outer endpoints). Extend a length when the next adjacent difference matches the previous one.
 
- 
+Changing the first or last element can extend the best run next to that endpoint by one. For each interior index `i`, consider three possibilities:
 
-Constraints:
+1. Replace `nums[i]` to extend the left run by one.
+2. Replace `nums[i]` to extend the right run by one.
+3. Join both runs. This is possible only if `nums[i + 1] - nums[i - 1]` is even. The replacement must be the midpoint, and both neighboring runs can be retained only when their common difference equals that midpoint difference.
 
-	
-4 <= nums.length <= 105
-	
-1 <= nums[i] <= 105
+The third case uses a single element from a side when that side's existing run has a different difference. This avoids incorrectly joining incompatible runs.
 
-## Approach & Complexity
+## Complexity
 
-- **Approach:** TODO - document key intuition and edge cases
-- **Time Complexity:** `O(...)`
-- **Space Complexity:** `O(...)`
+- **Time Complexity:** `O(n)` — two linear preprocessing passes and one pass over replacement positions.
+- **Space Complexity:** `O(n)` — the `left` and `right` arrays.
